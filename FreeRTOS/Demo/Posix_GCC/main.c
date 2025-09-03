@@ -83,11 +83,13 @@
 #endif
 
 /* Demo type is passed as an argument */
-#ifdef USER_DEMO
-    #define     mainSELECTED_APPLICATION    USER_DEMO
-#else /* Default Setting */
-    #define    mainSELECTED_APPLICATION     FULL_DEMO
-#endif
+// #ifdef USER_DEMO
+//     #define     mainSELECTED_APPLICATION    USER_DEMO
+// #else /* Default Setting */
+//     #define    mainSELECTED_APPLICATION     FULL_DEMO
+// #endif
+
+#define mainSELECTED_APPLICATION BLINKY_DEMO
 
 /* This demo uses heap_3.c (the libc provided malloc() and free()). */
 
